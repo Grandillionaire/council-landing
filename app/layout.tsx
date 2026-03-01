@@ -97,7 +97,7 @@ export default function RootLayout({
                 ratingValue: '4.9',
                 ratingCount: '127',
               },
-            }),
+            }).replace(/</g, '\\u003c'),
           }}
         />
       </body>
