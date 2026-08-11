@@ -39,7 +39,7 @@ export default function Home() {
                 Deploy
               </a>
               <a
-                href="https://github.com/Grandillionaire/StartupCouncilAI"
+                href="https://github.com/maximilliangrand/StartupCouncilAI"
                 className="px-4 py-2 bg-primary/10 hover:bg-primary/20 text-primary rounded-lg transition-colors font-medium"
               >
                 GitHub
@@ -73,7 +73,7 @@ export default function Home() {
 
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://vercel.com/new/clone?repository-url=https://github.com/Grandillionaire/StartupCouncilAI"
+              href="https://vercel.com/new/clone?repository-url=https://github.com/maximilliangrand/StartupCouncilAI"
               className="px-8 py-4 bg-primary hover:bg-primary/90 text-white rounded-xl font-medium transition-colors"
             >
               Deploy to Vercel
@@ -189,13 +189,13 @@ export default function Home() {
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://vercel.com/new/clone?repository-url=https://github.com/Grandillionaire/StartupCouncilAI"
+                href="https://vercel.com/new/clone?repository-url=https://github.com/maximilliangrand/StartupCouncilAI"
                 className="px-8 py-4 bg-primary hover:bg-primary/90 text-white rounded-xl font-medium transition-colors"
               >
                 Deploy now
               </a>
               <a
-                href="https://github.com/Grandillionaire/StartupCouncilAI"
+                href="https://github.com/maximilliangrand/StartupCouncilAI"
                 className="px-8 py-4 bg-surface hover:bg-surface/90 rounded-xl font-medium transition-colors border border-muted/30"
               >
                 View code
@@ -214,10 +214,10 @@ export default function Home() {
               <span className="text-muted text-sm">© 2024 StartupCouncil</span>
             </div>
             <div className="flex items-center gap-6">
-              <a href="https://github.com/Grandillionaire/StartupCouncilAI" className="text-muted hover:text-primary text-sm transition-colors">
+              <a href="https://github.com/maximilliangrand/StartupCouncilAI" className="text-muted hover:text-primary text-sm transition-colors">
                 GitHub
               </a>
-              <a href="https://vercel.com/new/clone?repository-url=https://github.com/Grandillionaire/StartupCouncilAI" className="text-muted hover:text-primary text-sm transition-colors">
+              <a href="https://vercel.com/new/clone?repository-url=https://github.com/maximilliangrand/StartupCouncilAI" className="text-muted hover:text-primary text-sm transition-colors">
                 Deploy
               </a>
             </div>
